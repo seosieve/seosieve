@@ -1,8 +1,8 @@
 ## Hi I'm Sieve <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30">
 
-> iOS Developer 🎧 <br>
+> Founder of Sieve Lab · Indie Developer 🎧 <br>
 > Rooted in design, shaping ideas into experiences that touch daily life <br>
-> Sculpting user experiences, emphasizing micro-interactions <br>
+> Building products solo, from design and code to launch and operation <br>
 <br>
 
 [![Seosieve's GitHub stats](https://github-stats-extended.vercel.app/api?username=seosieve&theme=tokyonight)](https://github.com/stats-organization/github-stats-extended)
@@ -30,6 +30,12 @@
 </div>
 
 ### Career
+> 2026.07 ~ Present
+- **Sieve Lab** (Founder · Solo Developer)
+
+  - Independent product studio, taking ideas from first sketch to live service
+  - Building mobile apps, web services and AI-powered content pipelines, all in-house
+
 > 2024.09 ~ 2026.04
 - [Vestella Lab](https://vestellalab.com/) (iOS Developer)
 
