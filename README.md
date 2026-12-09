@@ -33,7 +33,7 @@
 > 2026.07 ~ Present
 - **Sieve Lab** (Founder · Solo Developer)
 
-  - Independent product studio shipping apps, web services and AI-powered content, from first sketch to live service
+  - Independent Product Studio for Apps, Web Services & AI Content
 
 > 2024.09 ~ 2026.04
 - [Vestella Lab](https://vestellalab.com/) (iOS Developer)
