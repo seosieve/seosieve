@@ -31,7 +31,7 @@
 
 ### Career
 > 2026.07 ~ Present
-- **Sieve Lab** (Founder · Solo Developer)
+- **Sieve Lab** (Founder)
 
   - Independent Product Studio for Apps, Web Services & AI Content
 
